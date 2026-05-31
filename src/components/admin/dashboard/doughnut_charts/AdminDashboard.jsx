@@ -7,24 +7,8 @@ import { Chart, registerables } from 'chart.js';
 import AdminFilteration from '../../filters/AdminFilteration';
 import Modal from '../../../common/Modal';
 import { departments } from '../../../../utils/admin';
-// import AllocationsSummary from '../test_impact_dashboard/impact_dashboard';
-// import PeopleSummary from '../people_summary';
-// import BeneficiaryTypes from '../test_impact_dashboard/benificiary_type';
-// import OrganizationChart from '../test_impact_dashboard/organization';
-// import SectorChart from '../test_impact_dashboard/sector';
 import axiosInstance from '../../../../utils/axios';
-import BeneficiaryTypes from '../test_impact_dashboard/benificiary_type';
-import Organizations from '../test_impact_dashboard/organizations';
-// import Sectors from '../test_impact_dashboard/sectors';
-import Sectors from '../test_impact_dashboard/sectors';
-import AllocationsSummary from '../impact_dashboard';
-import PeopleSummary from '../people_summary';
 import LineChart from '../../../common/charts/line_chart';
-import ProgramApplicationCard from '../../../common/dashboard/program_application_card';
-import DeliverablesOverallCard from '../../../common/dashboard/deliverables_overall_card';
-import DepartmentReportsSummary from '../../../common/dashboard/department_reports_summary';
-import { DashboardDateRangeProvider } from '../../../../context/DashboardDateRangeContext';
-import FundraisingDashboard from '../../../common/charts/fundraising_dashboard';
     
 // doughnutChartRef = store, procurements, aaccounts_and_finance 
 // programsDoughnutChartRef  = programs module 
@@ -560,7 +544,7 @@ async   function getLineChartData(departmentData) {
               </DashboardDateRangeProvider>
             </>
           ) : null} */}
-                        <FundraisingDashboard />
+          <p className="admin-dashboard__placeholder">Admin dashboard</p>
         </div>
 
         {/* <div className="department-cards">{renderCards()}</div> */}
